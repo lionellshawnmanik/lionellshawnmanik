@@ -5,9 +5,10 @@
   
   |Project Name |Description |Tech Stack |
   | :--- | :--- | :--- |
-  | **<a href="https://eltenze.vercel.app">eltenze</a>** | Situs web resmi diri saya sendiri | `Html` |
-  | **<a href="https://crovyz.vercel.app">crovyz</a>** | Situs web resmi brand diri saya sendiri | `Html` `css`|
-  | **<a href="https://loop-social-oaahdxkz.manus.space/">loop</a>** | Situs web resmi sosial media saya sendiri | `css` `java script` |
+  | **<a href="https://eltenze.vercel.app">eltenze</a>** | Situs web resmi diri saya sendiri | `Html` `Css` |
+  | **<a href="https://crovyz.vercel.app">crovyz</a>** | Situs web resmi brand diri saya sendiri | `Html` `Css`|
+  | **<a href="https://loop-social-oaahdxkz.manus.space/">loop</a>** | Situs web resmi sosial media saya sendiri | `Html` `Css` `Java Script` |
+  | **<a href="https://websitekelasrpl.vercel.app">kelas</a>** |Situs web resmi kelas saya |`Html` `Css` `Json`|
 </div>
 
 <div align="center">
